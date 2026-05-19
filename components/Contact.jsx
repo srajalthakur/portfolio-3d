@@ -39,7 +39,7 @@ export default function Contact() {
 
           {/* LinkedIn */}
           <a 
-            href="https://linkedin.com/in/yourprofile" 
+            href="https://www.linkedin.com/in/srajal-singh-bb5920238/" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="p-4 glass rounded-full hover:scale-110 transition-transform"
