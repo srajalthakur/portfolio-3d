@@ -84,18 +84,6 @@
 
 ---
 
-## 📱 Screenshots
-
-| Hero Section | 3D Character | Projects |
-|---|---|---|
-| ![Hero](https://via.placeholder.com/800x400/0a0a0a/ffffff?text=Hero+Section) | ![3D](https://via.placeholder.com/800x400/0a0a0a/ffffff?text=3D+Character) | ![Projects](https://via.placeholder.com/800x400/0a0a0a/ffffff?text=Projects) |
-
-| Skills | About | Contact |
-|---|---|---|
-| ![Skills](https://via.placeholder.com/800x400/0a0a0a/ffffff?text=Skills) | ![About](https://via.placeholder.com/800x400/0a0a0a/ffffff?text=About) | ![Contact](https://via.placeholder.com/800x400/0a0a0a/ffffff?text=Contact) |
-
----
-
 ## 🛠️ Tech Stack
 
 | Layer | Technology |
